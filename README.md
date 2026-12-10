@@ -26,8 +26,21 @@ No third-party packages are required for the exercises in this repository.
 3. Explore `forloop.py`, `nestedloops.py`, and `iterables.py` for repetition
    and collections.
 4. Study `functions.py`, `arguments.py`, and `argumentscont.py` for reusable
-   code and arguments.
+   code and function arguments.
 5. Try the smaller applications and games listed below.
+
+## Topics
+
+- Variables and data types
+- User input and type conversion
+- Arithmetic and built-in math functions
+- Conditional statements
+- `for` and `while` loops
+- Lists, tuples, sets, and dictionaries
+- Functions and arguments
+- Random numbers
+- String, temperature, weight, and interest calculations
+- Encryption and text-based games
 
 ## Exercises and Projects
 
