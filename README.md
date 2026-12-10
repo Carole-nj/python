@@ -38,6 +38,9 @@ No third-party packages are required for the exercises in this repository.
 - `for` and `while` loops
 - Lists, tuples, sets, and dictionaries
 - Functions and arguments
+- Membership operators
+- List comprehensions
+- Match/case statements
 - Random numbers
 - String, temperature, weight, and interest calculations
 - Encryption and text-based games
@@ -52,6 +55,9 @@ No third-party packages are required for the exercises in this repository.
 | `argumentscont.py` | Keyword arguments and formatted phone numbers |
 | `dictionary.py` | Working with dictionary keys, values, and items |
 | `iterables.py` | Iterating over lists, tuples, sets, strings, and dictionaries |
+| `membershipoperators.py` | Testing membership with `in` and `not in` |
+| `listcomprehension.py` | Creating filtered and transformed lists |
+| `matchcasestatements.py` | Using Python match/case statements |
 | `forloop.py` | Loop examples |
 | `nestedloops.py` | Nested loop examples |
 | `generaterandomnumbers.py` | Generating random numbers |
