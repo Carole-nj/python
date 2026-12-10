@@ -1,32 +1,33 @@
 # Python Classes
 
 This repository contains Python exercises and small projects completed for
-Python classes. The examples begin with basic concepts and gradually introduce
-programming logic, loops, collections, functions, and user interaction.
+Python classes. The examples progress from basic syntax to loops, collections,
+functions, and interactive text-based programs.
 
 ## Getting Started
 
-Make sure Python 3 is installed, then open a terminal in this repository and
-run any exercise:
+Python 3 is required. Open a terminal in this repository and run a file:
 
 ```powershell
 python main.py
 ```
 
 Replace `main.py` with the name of another Python file to run that exercise.
+On systems where `python` is not available, try `python3` instead.
 
-## Topics Covered
+No third-party packages are required for the exercises in this repository.
 
-- Variables and data types
-- User input and type conversion
-- Arithmetic and math operations
-- Conditional statements
-- Loops and nested loops
-- Functions and function arguments
-- Dictionaries and collections
-- Random numbers
-- Countdown timers
-- Basic text-based programs and games
+## Learning Path
+
+1. Start with [`lesson 1/hello.py`](lesson%201/hello.py) for a basic `print`
+   statement.
+2. Open `main.py` to practice variables, input, type conversion, arithmetic,
+   math functions, and conditional statements.
+3. Explore `forloop.py`, `nestedloops.py`, and `iterables.py` for repetition
+   and collections.
+4. Study `functions.py`, `arguments.py`, and `argumentscont.py` for reusable
+   code and arguments.
+5. Try the smaller applications and games listed below.
 
 ## Exercises and Projects
 
@@ -34,15 +35,20 @@ Replace `main.py` with the name of another Python file to run that exercise.
 | --- | --- |
 | `main.py` | Python fundamentals, input, calculations, conditions, and exercises |
 | `functions.py` | Defining and calling functions |
+| `arguments.py` | Default and positional function arguments |
+| `argumentscont.py` | Keyword arguments and formatted phone numbers |
 | `dictionary.py` | Working with dictionary keys, values, and items |
+| `iterables.py` | Iterating over lists, tuples, sets, strings, and dictionaries |
 | `forloop.py` | Loop examples |
 | `nestedloops.py` | Nested loop examples |
 | `generaterandomnumbers.py` | Generating random numbers |
+| `excercises.py` | Calculator, weight, and temperature conversion exercises |
 | `countdowntimerprogram.py` | Countdown timer |
 | `pythoncalculator.py` | Calculator program |
 | `temperatureconverter.py` | Convert temperatures |
 | `weightconverter.py` | Convert weights |
 | `compoundinterestcalculator.py` | Compound interest calculator |
+| `encryptionprogram.py` | Simple message encryption and decryption |
 | `shoppingprogram.py` | Shopping cart program |
 | `concessionstandprogram.py` | Concession stand ordering program |
 | `madlibsgame.py` | Word-based Mad Libs story |
@@ -54,5 +60,5 @@ Replace `main.py` with the name of another Python file to run that exercise.
 ## Purpose
 
 These programs are learning examples and may overlap in topics as concepts are
-practiced in class. Contributions and improvements should remain beginner-
-friendly, easy to understand, and suitable for Python classroom use.
+practiced in class. Changes should remain beginner-friendly, easy to read, and
+suitable for Python classroom use.
